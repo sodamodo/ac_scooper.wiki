@@ -8,6 +8,9 @@ CREATE OR REPLACE FUNCTION dst_offset() RETURNS void AS $$
         END;
 $$ LANGUAGE plpgsql;
 </code>
+<br>
+
+***
 
 <code>
 CREATE TRIGGER dst_offset_trigger
