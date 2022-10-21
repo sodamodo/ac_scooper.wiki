@@ -8,3 +8,10 @@ CREATE OR REPLACE FUNCTION dst_offset() RETURNS void AS $$
         END;
 $$ LANGUAGE plpgsql;
 </code>
+
+<code>
+CREATE TRIGGER dst_offset_trigger
+    AFTER INSERT ON vehicles
+    EXECUTE FUNCTION dst_offset();
+
+</code>
